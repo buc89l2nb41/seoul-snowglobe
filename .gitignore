@@ -1,0 +1,9 @@
+# 렌더링 결과와 시험 파일 (용량이 커서 PC에만 보관)
+photoreal/frames/
+photoreal/test/
+photoreal/out/
+photoreal/*.mp4
+photoreal/*.blend
+photoreal/*.blend1
+photoreal/*.log
+photoreal/__pycache__/
