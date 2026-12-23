@@ -7,3 +7,9 @@ photoreal/*.blend
 photoreal/*.blend1
 photoreal/*.log
 photoreal/__pycache__/
+
+# 걸어 다니는 광장 시험 파일
+walk/test/
+walk/src/pano/
+walk/src/*.hdr
+walk/src/panor/
